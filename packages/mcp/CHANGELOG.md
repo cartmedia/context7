@@ -1,5 +1,11 @@
 # @upstash/context7-mcp
 
+## 4.9.22
+
+### Patch Changes
+
+- 69838ce: grep-code sends several paths as paths, so the answer names each path that is not in the repository.
+
 ## 4.9.21
 
 ### Patch Changes
